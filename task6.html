@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ювелирный магазин</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style5.css" type="text/css">
+</head>
+<body>
+    <div id="loader" class="loader"></div>
+    <h1>
+        Ювелирный магазин
+        <button id="favorites-btn">
+            <img src="https://img.icons8.com/material-outlined/24/000000/hearts.png" alt="Избранное">
+        </button>
+    </h1>
+    
+    <div id="notification" class="content-div"></div>
+    
+    <div id="search-section" class="content-div">
+        <h2>Фильтры</h2>
+        <div id="filter-section">
+          <div id="dynamic-filters"></div>
+          <button type="button" id="reset-filter-btn">Очистить фильтры</button>
+        </div>
+        <div id="catalog" class="content-div"></div>
+        <button id="cart-btn">Перейти в корзину</button>
+      </div>
+    
+    <div id="favorites-modal">
+        <div class="modal-content">
+            <button class="close-btn">&times;</button>
+            <div id="favorites-content">
+                <p>Ваши избранные товары!</p>
+            </div>
+        </div>
+    </div>
+    <script src="js/script5.js"></script>
+</body>
+</html>

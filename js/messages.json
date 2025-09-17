@@ -1,0 +1,47 @@
+[
+  {
+    "id": "fxp9qa5mw",
+    "name": "Анна",
+    "email": "annatyreiko@gmail.com",
+    "interest": "rings",
+    "message": "Понравилось ваше кольцо, хочу еще купить золото!",
+    "date": "2025-05-17T15:22:06.136Z",
+    "status": "new"
+  },
+  {
+    "id": "peyku60cx",
+    "name": "Анна",
+    "email": "annatyreiko@gmail.com",
+    "interest": "bracelets",
+    "message": "Браслет огонь!!!",
+    "date": "2025-05-18T12:14:45.024Z",
+    "status": "new"
+  },
+  {
+    "id": "g27ikjy9b",
+    "name": "Мария",
+    "email": "maria",
+    "interest": "rings",
+    "message": "Куплю еще серебро",
+    "date": "2025-05-18T12:15:55.652Z",
+    "status": "new"
+  },
+  {
+    "id": "tz9v3k7p9",
+    "name": "Анна",
+    "email": "annatyreiko@gmail.com",
+    "interest": "rings",
+    "message": "все супер!!!",
+    "date": "2025-05-18T12:17:40.525Z",
+    "status": "new"
+  },
+  {
+    "id": "ixq7e81bh",
+    "name": "Анна",
+    "email": "annatyreiko@gmail.com",
+    "interest": "rings",
+    "message": "кольцо",
+    "date": "2025-05-20T06:39:07.249Z",
+    "status": "new"
+  }
+]

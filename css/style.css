@@ -1,0 +1,502 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+    font-family: sans-serif;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%; 
+    height: 80px; 
+    position: relative;
+}
+
+.header-left, .header-right {
+    display: flex;
+    align-items: center;
+    height: 100%; 
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.header-left {
+    width: 60%;
+    background-color: white; 
+    color: black;
+}
+
+.header-right {
+    width: 40%;
+    background-color: #1a1a1a; 
+    justify-content: flex-end; 
+}
+
+.header-left .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+.heart {
+    width: 22px;
+    height: 19px;
+    margin-left: 40px; 
+    margin-top:10px;
+}
+
+.man {
+    width: 13px;
+    height: 20px;
+    margin-left: 40px; 
+    margin-top:10px;
+}
+
+.shopping {
+    width: 15px;
+    height: 20px;
+    margin-left: 40px; 
+    margin-top:10px;
+}
+
+.nav {
+    width: 30px;
+    height: 16px;
+    margin-left: 100px; 
+    margin-top:10px;
+}
+
+.header-right span {
+    color:white;
+    margin-top:10px;
+    margin-left:10px;
+    font-weight: lighter;
+}
+
+.first-page-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    height: calc(100vh - 80px); 
+    position: relative;
+}
+
+
+.content-left {
+    width: 60%;
+    background-color: white;
+    color: black;
+    align-items: flex-start; 
+    justify-content: center;
+}
+
+.content-right {
+    width: 40%;
+    background-color: #1a1a1a;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+    align-items: flex-end;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.content-left h1 {
+    font-size: 48px;
+    font-family: Cormorant;
+    font-weight: 100;
+    margin: 220px 162px;
+}
+
+.content-left hr {
+    color:#1a1a1a;
+    width: 130px;
+    margin: -200px 290px;
+}
+
+.content-left a {
+    text-decoration: none;
+    color: black;
+}
+
+.collection-link {
+    font-size: 16px;
+    font-family: Cormorant;
+    font-weight: 100;
+    font-style: italic;
+    margin: 186px 0 0 458px;
+    z-index: 5;
+    white-space: nowrap;
+}
+
+.content-right p {
+    margin: 5px 0;
+    font-size: 14px;
+    font-family: Cormorant;
+    font-weight: 300;
+}
+
+.content-right .price {
+    font-size: 18px;
+    font-family: Segoe UI;
+    font-weight: 200;
+    font-style: italic;
+    color: #EFC58B;
+}
+
+.ring {
+    position: absolute;
+    top: 50%;
+    left: 60%; 
+    transform: translate(-50%, -50%);
+    max-width: 322px;
+    z-index: 1;
+}
+
+.language-switcher {
+    position: absolute;
+    bottom: 20px;
+    left: 40px;
+    font-size: 14px;
+}
+
+.language-switcher span {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.language-switcher span:first-child {
+    font-weight: bold;
+}
+
+.category-container {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.category {
+    position: relative;
+    width: 50%;
+    margin: 20px 0;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.category img {
+    width: 710px;
+    height: 587px;
+    display: block;
+    z-index: 1;
+}
+
+.overlay h2 {
+    font-size: 64px;
+    font-family: Cormorant;
+    font-weight: 300;
+    margin-bottom: 23px;
+}
+
+.overlay p {
+    font-size: 24px;
+    font-family: Cormorant;
+    font-weight: 100;
+    margin-bottom: -30px;
+}
+
+.overlay {
+    position: absolute;
+    top: 0; 
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    z-index: 2;
+}
+
+.overlay hr {
+    width: 130px;
+    margin: 20px auto;
+    border: 1px solid white;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.left-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+    background-color: #2a2a2a;
+}
+
+.left-section h2, .left-section span {
+    font-size: 45px;
+    margin-bottom: 7px;
+    font-family: Cormorant;
+    font-weight: 300;
+    color:white;
+}
+
+.left-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.8;
+    font-family: Cormorant;
+    font-weight: 200;
+    color:white;
+}
+
+.left-section .input-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.left-section input {
+    padding: 10px;
+    width: 300px;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    font-size: 16px;
+}
+
+.left-section button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.map-section {
+    flex: 1;
+    position: relative;
+    width:367px;
+    height: 641px;
+    background-image: url('./pictures/MoskowMap.png') no-repeat center/cover;
+}
+
+.map-section img {
+    width:100%;
+    height: 641px;
+    z-index: 1;
+}
+
+.marker {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: url("./pictures/marker.png") no-repeat center;
+    background-size: contain;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    z-index: 1000;
+}
+
+.marker img{
+    width: 35px;
+    height: 40px;
+}
+
+.marker:hover {
+    transform: scale(1.2);
+}
+
+.marker:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+.tooltip {
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+}
+
+.menu-container {
+    position: relative;
+    display: inline-block;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.burger-icon {
+    width: 20px;
+    height: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 50px;
+    left: 0;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    min-width: 160px;
+    text-align: left;
+    overflow: hidden;
+    width: auto;
+    
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight:300;
+    font-family: Cormorant;
+}
+
+.dropdown-menu a:hover {
+    background: #f0f0f0;
+}
+
+.menu-container:hover .dropdown-menu {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.jewelry-slider {
+    width: 100%;
+    padding: 40px 0;
+    background-color: #f8f8f8;
+    position: relative;
+}
+
+.slider-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    height: 380px; /* Уменьшенная высота */
+}
+
+.slider-title {
+    font-family: 'Cormorant', serif;
+    font-size: 28px; /* Уменьшенный размер */
+    font-weight: 300;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.slider-wrapper {
+    width: 260px; /* Уменьшенная ширина */
+    height: 100%;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.slider-track {
+    display: flex;
+    position: absolute;
+    left: 0;
+    transition: transform 0.5s ease-in-out;
+    height: 100%;
+}
+
+.jewelry-card {
+    width: 260px;
+    margin-right: 20px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    height: 360px; 
+    display: flex;
+    flex-direction: column; 
+}
+
+.jewelry-img {
+    width: 100%;
+    height: 220px; 
+    object-fit: cover;
+}
+
+.jewelry-info {
+    padding: 5px;
+}
+
+.jewelry-name {
+    font-family: 'Cormorant', serif;
+    font-size: 18px; 
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.jewelry-desc {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 12px; 
+    color: #666;
+    margin-bottom: 5px;
+    line-height: 1.4;
+}
+
+.jewelry-price {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px; 
+    font-weight: 600;
+    color: #EFC58B;
+}
+
+.slider-nav {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.slider-nav button {
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: #1a1a1a;
+}

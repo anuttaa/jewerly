@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Корзина - Ювелирный магазин</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/cart.css" type="text/css">
+</head>
+<body>
+  <div id="notification"></div>
+  <div id="loader" class="loader-overlay">
+    <div class="loader-spinner"></div>
+  </div>
+  
+  <h1>Корзина</h1>
+  <button id="back-to-catalog-btn">Вернуться в каталог</button>
+  <button id="back-to-main-btn">Вернуться в магазин</button>
+
+  <div class="content-div" id="cart-section">
+    <h2>Ваши покупки</h2>
+    <div>
+      <label for="discount-factor">Коэффициент:</label>
+      <select id="discount-factor">
+        <option value="1">1 (без скидки)</option>
+        <option value="0.9">0.9 (скидка 10%)</option>
+        <option value="0.8">0.8 (скидка 20%)</option>
+        <option value="0.7">0.7 (скидка 30%)</option>
+        <option value="0.5">0.5 (скидка 50%)</option>
+      </select>
+      <button id="recalculate-type-btn">Пересчитать по типу</button>
+      <button id="recalculate-group-btn">Пересчитать по группе</button>
+      <button id="highlight-max-btn">Выделить самое дорогое</button>
+      <button id="reset-discounts-btn">Сбросить скидки</button>
+    </div>
+    
+    <table id="cart-table">
+      <thead>
+        <tr>
+          <th>Название</th>
+          <th>Материал</th>
+          <th>Размер</th>
+          <th>Тип</th>
+          <th>Цена</th>
+          <th>Итоговая стоимость</th>
+          <th>Действия</th>
+        </tr>
+      </thead>
+      <tbody id="cart-body"></tbody>
+    </table>
+    <div id="total-price">Итоговая сумма: <span>0</span></div>
+  </div>
+  <script src="js/cart.js"></script>
+</body>
+</html>

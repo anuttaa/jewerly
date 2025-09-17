@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Опрос по ювелирным изделиям</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@100;300&family=Segoe+UI:wght@200&display=swap" rel="stylesheet">
+    <link rel=stylesheet href="./css/task4style.css" type="text/css">
+</head>
+<body>
+    <article>
+        <h1>Найдите идеальное ювелирное изделие</h1>
+        
+        <form id="jewelry-survey" onsubmit="handleSubmit(event)">
+            <h2>1. Выберите тип изделия и материал</h2>
+            <div class="form-group">
+                <label for="jewelry-type">Тип изделия:</label>
+                <select id="jewelry-type" name="jewelry-type" required>
+                    <option value="" disabled selected>Выберите тип</option>
+                    <option value="ring">Кольцо</option>
+                    <option value="earrings">Серьги</option>
+                    <option value="necklace">Ожерелье</option>
+                    <option value="bracelet">Браслет</option>
+                    <option value="pendant">Подвеска</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="material">Материал:</label>
+                <select id="material" name="material" required>
+                    <option value="" disabled selected>Выберите материал</option>
+                    <option value="gold">Золото</option>
+                    <option value="white-gold">Белое золото</option>
+                    <option value="silver">Серебро</option>
+                    <option value="platinum">Платина</option>
+                </select>
+            </div>
+
+            <h2>2. Выберите камни и стиль</h2>
+            <div class="form-group">
+                <label>Предпочитаемые камни (выберите хотя бы один):</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="stones" value="diamonds"> Бриллианты</label>
+                    <label><input type="checkbox" name="stones" value="emeralds"> Изумруды</label>
+                    <label><input type="checkbox" name="stones" value="rubies"> Рубины</label>
+                    <label><input type="checkbox" name="stones" value="sapphires"> Сапфиры</label>
+                    <label><input type="checkbox" name="stones" value="no-stones"> Без камней</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="style">Стиль изделия:</label>
+                <select id="style" name="style" required>
+                    <option value="" disabled selected>Выберите стиль</option>
+                    <option value="classic">Классический</option>
+                    <option value="modern">Современный</option>
+                    <option value="vintage">Винтажный</option>
+                    <option value="minimalist">Минималистичный</option>
+                </select>
+            </div>
+
+            <h2>3. Укажите размер и бюджет</h2>
+            <div class="form-group">
+                <label for="ring-size">Размер кольца (если выбрано кольцо):</label>
+                <input type="number" id="ring-size" name="ring-size" min="15" max="25" step="0.5" placeholder="Например, 17.5">
+            </div>
+
+            <div class="form-group">
+                <label for="budget">Ваш бюджет (₽):</label>
+                <input type="range" id="budget" name="budget" min="50000" max="1000000" step="10000" value="50000" required>
+                <div class="range-value" id="budget-value">50 000 ₽</div>
+            </div>
+
+            <h2>4. Дополнительные пожелания</h2>
+            <div class="form-group">
+                <label for="engraving">Желаете ли гравировку? (укажите текст, если да):</label>
+                <input type="text" id="engraving" name="engraving" maxlength="50" placeholder="Например, 'С любовью, 2025'">
+            </div>
+
+            <button type="submit">Отправить</button>
+        </form>
+    </article>
+
+    <div class="modal" id="result-modal">
+        <div class="modal-content">
+            <h2>Ваши предпочтения</h2>
+            <ul id="result-list"></ul>
+            <div class="modal-buttons">
+                <button onclick="closeModal()">Закрыть окно</button>
+                <button onclick="goBack()">Вернуться</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script4.js"></script>
+</body>
+</html>

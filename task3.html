@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel=stylesheet href="./css/task3style.css" type="text/css">
+    <title>Task 3</title>
+</head>
+<body>
+    <header>
+        <h1>Выбор изделия</h1>
+    </header>
+
+    <div class="container">
+        <article>
+        <label for="caption">Выберите раздел изделий:</label>
+        <select id="caption">
+            <option value="">Выберите</option>
+            <option value="Женское">Женское</option>
+            <option value="Мужское">Мужское</option>
+            <option value="Унисекс">Унисекс</option>
+        </select>
+
+        <label for="borderWidth">Ширина рамки:</label>
+        <select id="borderWidth">
+            <option value="1">1px</option>
+            <option value="3">3px</option>
+            <option value="5">5px</option>
+        </select>
+
+        <label for="borderColor">Цвет рамки:</label>
+        <select id="borderColor">
+            <option value="black">Чёрный</option>
+            <option value="red">Красный</option>
+            <option value="blue">Синий</option>
+            <option value="green">Зелёный</option>
+        </select>
+
+        <label for="opacity">Прозрачность:</label>
+        <select id="opacity">
+            <option value="1">100%</option>
+            <option value="0.75">75%</option>
+            <option value="0.5">50%</option>
+            <option value="0.25">25%</option>
+        </select>
+
+        <label for="imageSelect">Выбор изображения:</label>
+        <select id="imageSelect">
+            <option value="">Выберите</option>
+            <option value="silverRing">Серебрянное кольцо</option>
+            <option value="gold">Золотая цепочка</option>
+            <option value="silverBraslet">Серебрянный браслет</option>
+        </select>
+
+        <button onclick="updateImage()">Показать изображение</button>
+
+        <div id="imageDisplay">
+            <div class="image-wrapper" id="imageWrapper">
+                <img id="selectedImage" src="" alt="Выбранное изображение">
+                <div class="image-caption" id="imageCaption"></div>
+            </div>
+            <div class="image-info" id="imageInfo"></div>
+        </div>
+        </article>
+
+        <aside>
+            <h2>Дополнительная информация</h2>
+            <p>Здесь может быть размещена дополнительная информация или ссылки.</p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Moon River</p>
+    </footer>
+
+  <script src="js/script3.js"></script>
+</body>
+</html>

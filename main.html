@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <title>Financial Automation</title>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="header-left">
+                <img class="logo" src="pictures/logo.svg" alt="logo">
+            </div>
+            <div class="header-right">
+                <img class="heart" src="./pictures/heart.png" alt="Heart">
+                <img class="man" src="./pictures/man.png" alt="Man">
+                <a href="cart.html">
+                    <img class="shopping" src="./pictures/shopping.png" alt="Shopping">
+                </a>
+                <span>1</span>
+                <div class="menu-container">
+                    <img src="./pictures/nav.png" alt="Меню" class="burger-icon">
+                    <nav class="dropdown-menu">
+                        <a href="task4.html">Предпочтения</a>
+                        <a href="task5.html">Управление магазином</a>
+                        <a href="task9.html">Обратная связь</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="first-page-container">
+            <div class="content-left">
+                <h1>HIGH JEWELRY</h1>
+                <hr>
+                <p class="collection-link"><a href="task6.html">Смотреть коллекцию</a></p>
+                <div class="language-switcher">
+                    <span>RU</span> <span>EN</span>
+                </div>
+            </div>
+            <img class="ring" src="./pictures/ring.png" alt="Ring">
+            <div class="content-right">
+                <p>КОЛЬЦО TRINITY, CARTIER</p>
+                <p>Белое золото, бриллианты</p>
+                <p class="price">498 000 ₽</p>
+            </div>
+        </section>
+        <section class="category-container">
+            <div class="category">
+                <img src="./pictures/menBackground.png" alt="Мужской раздел">
+                <div class="overlay">
+                    <p>Перейти в раздел</p>
+                    <h2>Для мужчин</h2>
+                    <hr>
+                </div>
+            </div>
+            <div class="category">
+                <img src="./pictures/womanBackground.png" alt="Женский раздел">
+                <div class="overlay">
+                    <p>Перейти в раздел</p>
+                    <h2>Для женщин</h2>
+                    <hr>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container">
+                <div class="left-section">
+                    <h2 style="margin-bottom: 2px;">Найди</h2><span style="margin-top: 2px;">бутик около себя</span>
+                    <p style="margin-bottom: 2px;">Введи свой адрес и узнай о самом ближайшем</p><p style="margin-top: 2px;">бутике к вам</p>
+                    <div class="input-group">
+                        <input type="text" placeholder="Введи адрес">
+                        <button><img src="./pictures/line.png" alt="Стрелка"></button>
+                    </div>
+                </div>
+                <div class="map-section">
+                    <img src="./pictures/MoskowMap.png" alt="Карта">
+                    <div class="marker" style="top: 20%; left: 30%;">
+                        <img src="./pictures/marker.png" alt="ул. Тверская 24">
+                        <div class="tooltip">ул. Тверская 24</div>
+                    </div>
+                    <div class="marker" style="top: 40%; left: 50%;">
+                        <img src="./pictures/marker.png" alt="ул. Арбат 12">
+                        <div class="tooltip">ул. Арбат 12</div>
+                    </div>
+                    <div class="marker" style="top: 60%; left: 70%;">
+                        <img src="./pictures/marker.png" alt="ул. Ленина 5">
+                        <div class="tooltip">ул. Ленина 5</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="jewelry-slider">
+            <div class="slider-container">
+                <h2 class="slider-title">Избранные изделия</h2>
+                <div class="slider-wrapper">
+                    <div class="slider-track" id="sliderTrack"></div>
+                </div>
+                <div class="slider-nav">
+                    <button id="prevBtn">‹</button>
+                    <button id="nextBtn">›</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>

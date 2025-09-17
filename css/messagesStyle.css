@@ -1,0 +1,25 @@
+    .message-list {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .message-item {
+      border-bottom: 1px solid #eee;
+      padding: 15px 0;
+    }
+
+    .message-item:last-child {
+      border-bottom: none;
+    }
+
+    .message-item h4 {
+      margin-bottom: 5px;
+    }
+
+    .message-item p {
+      margin: 2px 0;
+    }

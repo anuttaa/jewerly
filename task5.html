@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Ювелирный магазин</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style5.css" type="text/css">
+</head>
+<body>
+  <div id="loader" class="loader"></div>
+  <h1>
+    Ювелирный магазин
+    <button id="favorites-btn">
+      <img src="https://img.icons8.com/material-outlined/24/000000/hearts.png" alt="Избранное">
+    </button>
+  </h1>
+
+  <div id="notification"></div>
+
+  <div id="add-item-section" class="content-div">
+    <h2>Добавить новое изделие</h2>
+    <div>
+      <input type="text" id="item-name" placeholder="Название">
+      <span class="error-message" style="display: none;"></span>
+    </div>
+    <div>
+      <input type="text" id="item-material" placeholder="Материал">
+      <span class="error-message" style="display: none;"></span>
+    </div>
+    <div>
+      <input type="text" id="item-size" placeholder="Размер">
+      <span class="error-message" style="display: none;"></span>
+    </div>
+    <div>
+      <input type="text" id="item-style" placeholder="Стиль">
+      <span class="error-message" style="display: none;"></span>
+    </div>
+    <button id="add-item-btn">Добавить изделие</button>
+    <button type="button" id="reset-add-item-btn">Очистить все</button>
+  </div>
+
+  <div id="search-section" class="content-div">
+    <h2>Поиск и фильтры</h2>
+    <div>
+      <input type="text" id="search-term" placeholder="Поиск по названию или материалу">
+      <span class="error-message" style="display: none;"></span>
+    </div>
+    <button id="search-btn">Найти</button>
+    <button type="button" id="reset-search-btn">Очистить поиск</button>
+    <div id="search-results"></div>
+    <div id="filter-section">
+      <h3>Фильтры</h3>
+      <div id="dynamic-filters"></div>
+      <button type="button" id="reset-filter-btn">Очистить фильтры</button>
+    </div>
+    <div id="catalog" class="content-div"></div>
+  </div>
+
+  <div id="add-property-section" class="content-div">
+    <h2>Добавить свойство</h2>
+    <div>
+      <input type="text" id="property-item-id" placeholder="ID изделия">
+      <span class="error-message" style="display: none;"></span>
+    </div>
+    <select id="property-name">
+      <option value="color">Цвет</option>
+      <option value="weight">Вес</option>
+      <option value="price">Цена</option>
+      <option value="image">URL изображения</option>
+    </select>
+    <div>
+      <input type="text" id="property-value" placeholder="Значение">
+      <span class="error-message" style="display: none;"></span>
+    </div>
+    <button id="add-property-btn">Добавить свойство</button>
+    <button type="button" id="reset-property-btn">Очистить все</button>
+  </div>
+
+  <div id="remove-property-section" class="content-div">
+    <h2>Удалить свойство</h2>
+    <div>
+      <input type="text" id="remove-property-item-id" placeholder="ID изделия">
+      <span class="error-message" style="display: none;"></span>
+    </div>
+    <select id="remove-property-name">
+      <option value="color">Цвет</option>
+      <option value="weight">Вес</option>
+      <option value="price">Цена</option>
+      <option value="image">URL изображения</option>
+    </select>
+    <button id="remove-property-btn">Удалить свойство</button>
+    <button type="button" id="reset-remove-property-btn">Очистить все</button>
+  </div>
+  
+  <div id="favorites-modal">
+    <div class="modal-content">
+      <button class="close-btn">×</button>
+      <div id="favorites-content">
+        <p>Ваши избранные товары!</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script5.js"></script>
+</body>
+</html>

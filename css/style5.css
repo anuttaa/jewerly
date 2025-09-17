@@ -1,0 +1,392 @@
+body {
+    font-family: 'Playfair Display', serif;
+    background-color: #f8f5f0;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #b89778;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 2.5em;
+    padding: 20px 0;
+    background-color: #8a633f;
+    color: #fff;
+    margin: 0;
+    position: relative;
+  }
+
+  #catalog {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  .jewelry-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    opacity: 0;
+    animation: fadeIn 0.5s ease forwards;
+  }
+
+  .jewelry-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .jewelry-item h3 {
+    font-size: 1.5em;
+    margin: 0 0 10px;
+    color: #b89778;
+  }
+
+  .jewelry-item p {
+    margin: 5px 0;
+    font-size: 1em;
+    color: #555;
+  }
+
+  .jewelry-item img {
+    max-width: 100px;
+    height: auto;
+    border-radius: 5px;
+    margin-top: 10px;
+  }
+
+  .content-div {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  input, select {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1em;
+  }
+
+  button {
+    background-color: #b89778;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Playfair Display', serif;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+  }
+
+  button:hover {
+    background-color: #a07b5e;
+  }
+
+  #search-results {
+    background-color: #f0ece3;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+  }
+
+  #search-results h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+  }
+
+
+  #favorites-btn {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  #favorites-btn img {
+    width: 30px;
+    height: 30px;
+  }
+
+#favorites-modal {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;  
+    height: 100vh; 
+    background-color: rgba(0, 0, 0, 0.6); 
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#favorites-modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+  .modal-content h2 {
+    margin-top: 0;
+  }
+
+  .modal-content .favorite-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .modal-content .remove-btn {
+    background-color: #f44336;
+    padding: 5px 10px;
+    font-size: 0.9em;
+  }
+
+  .modal-content .remove-btn:hover {
+    background-color: #d32f2f;
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    cursor: pointer;
+  }
+
+  .favorite-heart, .delete-btn {
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 36px; /* Фиксированная высота для выравнивания */
+    display: inline-flex; /* inline-flex для горизонтального расположения */
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px; /* Расстояние между кнопками и от контента */
+  }
+  
+  .favorite-heart {
+    background: none;
+    padding: 0 8px; /* Небольшой отступ для иконки */
+  }
+  
+  .favorite-heart img {
+    width: 24px;
+    height: 24px;
+    vertical-align: middle; /* Центрирование иконки */
+  }
+  
+  .delete-btn {
+    background-color: #b89778;
+    color: #fff;
+    padding: 0 10px; /* Отступ для текста */
+  }
+  
+  .favorite-heart:hover {
+    background-color: #f0e6dc; 
+    transform: scale(1.2);
+  }
+  
+  .delete-btn:hover {
+    background-color: #a07b5e;
+  }
+
+  #notification {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    padding: 15px 25px;
+    border-radius: 5px;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2em;
+    z-index: 2000;
+    opacity: 0;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  #notification.success {
+    background-color: #4CAF50;
+  }
+
+  #notification.error {
+    background-color: #f44336;
+  }
+
+  #notification.show {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  input.invalid {
+    border-color: red;
+    background-color: #ffe6e6;
+  }
+  
+  .error-message {
+    color: red;
+    font-size: 12px;
+    display: block; 
+    margin-top: 5px;
+  }
+  .content-div > div {
+    position: relative;
+    margin-bottom: 10px;
+  }
+  
+  .reset-single {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: none;
+    border: none;
+    background: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: #888;
+  }  
+  
+  #filter-section {
+    margin: 15px 0;
+  }
+  
+  #dynamic-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  #filter-section {
+    margin: 15px 0;
+    padding: 10px;
+  }
+  
+  #filter-section h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+  }
+  
+  #dynamic-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  #dynamic-filters .content-div {
+    flex: 1 1 200px;
+    margin: 5px 0;
+  }
+  
+  #dynamic-filters select {
+    width: 100%;
+  }
+  
+  #reset-filter-btn {
+    background-color: #b89778;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Playfair Display', serif;
+    font-size: 1em;
+  }
+  
+  #reset-filter-btn:hover {
+    background-color: #a07b5e;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .loader {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #b89778;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    z-index: 9999;
+  }
+  
+  .loader.active {
+    display: block;
+  }
+  
+  @keyframes spin {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+  }
+  
+  @media (max-width: 768px) {
+    .content-div {
+      padding: 15px;
+    }
+  
+    input, select, button {
+      width: 100%;
+    }
+  
+    .jewelry-item {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .favorite-heart, .delete-btn {
+      margin-left: 0;
+      margin-top: 10px;
+    }
+  }
